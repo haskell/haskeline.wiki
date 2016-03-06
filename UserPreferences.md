@@ -25,4 +25,4 @@ Each line of a `.haskeline` file sets one preference field; field names are case
 | | If this is set to `IgnoreConsecutive`, a line will not be added to the history if it matches the previous entry. If it is set to `IgnoreAll`, all previous entries matching the current line will be removed. |
 | | This preference is available in haskeline>=0.6.2.|
 
-See also CustomKeyBindings.
+See also [[CustomKeyBindings]].
