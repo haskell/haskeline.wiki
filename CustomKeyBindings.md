@@ -29,7 +29,7 @@ The following lines will cause the backspace key to move one character to the le
 
 ### Vi-style History ###
 
-(See ViModeCompatibility.)
+(See [[ViModeCompatibility]].)
 
 ### Control-left/right ###
 
@@ -77,4 +77,4 @@ Originally suggested by Trent Buck:
     bind: ] right
     bind: ) right
 
-These bindings automatically closes each opening brace; for example, pressing {{{'('}}} will first insert {{{"()"}}} and then move the cursor one character to the left.
+These bindings automatically closes each opening brace; for example, pressing `'('` will first insert `"()"` and then move the cursor one character to the left.
