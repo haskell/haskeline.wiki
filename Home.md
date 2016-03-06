@@ -7,7 +7,7 @@ Haskell programs.
 Features:
 
 * Provides a [rich line editing interface](KeyBindings).
-* A `~/.haskeline` file allows customization of [preferences](UserPrefs) and [custom key bindings](CustomKeyBindings).
+* A `~/.haskeline` file allows customization of [preferences](UserPreferences) and [custom key bindings](CustomKeyBindings).
 * Runs on POSIX-compatible systems, using the [terminfo](http://hackage.haskell.org/cgi-bin/hackage-scripts/package/terminfo) library to support non-ANSI terminals.
 * Runs on Windows using MinGW.
 * [Supports Unicode](UnicodeSupport) cross-platform.
