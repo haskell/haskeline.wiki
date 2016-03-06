@@ -2,7 +2,7 @@
 
 Haskeline provides a line-editing user interface with many interactivity commands.  Currently the user may choose either `Emacs` or `Vi` style bindings by editing the `~/.haskeline` file; see UserPrefs for more details.
 
-As of version 0.5, the user may specify [CustomKeyBindings custom key bindings] in their `.haskeline` file.
+As of version 0.5, the user may specify [custom key bindings](CustomKeyBindings) in their `.haskeline` file.
 
 Commands marked with (\*) are available in version 0.6.2 and later.  Commands marked
 with (\*\*) are available in version 0.6.2.3 and later.
