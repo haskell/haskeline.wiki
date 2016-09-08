@@ -13,7 +13,7 @@ Some examples
 
     getInputLine "\ESC[1;32m\STXPrompt:\ESC[0m\STX"
 
-prints out the prompt string `"Prompt:"` in green text.  The first escape sequence (`"\ESC[1;32m\STX"`) changes the text color to green, and the second (`"\ESC[0m"`) turns the color back to normal.
+prints out the prompt string `"Prompt:"` in green text.  The first escape sequence (`"\ESC[1;32m\STX"`) changes the text color to green, and the second (`"\ESC[0m\STX"`) turns the color back to normal.
 
 If GHC (or the ghci-haskeline package) has been compiled against haskeline-0.6.3 or newer, adding the following line to your `~/.ghci` file will turn the prompt string green:
 
