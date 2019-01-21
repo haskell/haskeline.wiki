@@ -21,10 +21,15 @@ These features are pretty new, so feedback and suggestions are encouraged.
 
 ## Examples ##
 
+### Binding the backspace key
+
 The following lines will cause the backspace key to move one character to the left nondestructively, and meta-backspace to delete the character to the left of the cursor:
 
     bind: backspace left
     bind: meta-backspace backspace
+
+### Blog: binding `F7` to the `ghci` `:reload` command
+https://blog.rcook.org/blog/2018/ghci-custom-key-bindings/
 
 
 ### Vi-style History ###
