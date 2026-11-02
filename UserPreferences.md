@@ -1,8 +1,8 @@
 # User preferences #
 
-Haskeline's user interface may be customized by editing a `~/.haskeline` file.
+Haskeline's user interface may be customized by editing a `$XDG_CONFIG_HOME/haskeline/haskeline` or `~/.haskeline` file.
 
-Each line of a `.haskeline` file sets one preference field; field names are case insensitive and unparseable lines are ignored.  For example:
+Each line of a haskeline file sets one preference field; field names are case insensitive and unparseable lines are ignored.  For example:
 
     editMode: Vi
     completionType: MenuCompletion
