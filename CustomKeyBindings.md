@@ -1,6 +1,6 @@
 # Custom Key Bindings #
 
-As of version 0.5, the user may specify custom key bindings in their `.haskeline` file.  The two new settings are:
+As of version 0.5, the user may specify custom key bindings in their `$XDG_CONFIG_HOME/haskeline/haskeline` file.  The two new settings are:
 
 * `bind: <key> <keys>` (bind the first key to the actions of the second key)
 * `keyseq: <term> <string> <key>` (POSIX-only: add a new key sequence)
